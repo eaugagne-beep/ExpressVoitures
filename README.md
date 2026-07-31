@@ -59,8 +59,3 @@ Application web ASP.NET Core MVC permettant de gérer l’inventaire de véhicul
 - Migrations utilisées pour créer et mettre à jour la base
 - SQL Server utilisé comme moteur de base de données
 
-# Installation et lancement
-
-1. Cloner le projet :
-
-https://github.com/eaugagne-beep/projet_5_Cr-ez-votre-premi-re-application-avec-ASP-.NET-Core.git
